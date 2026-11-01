@@ -16,8 +16,8 @@
 	title="Oikos Map"
 	description="Map the people in your household of influence: who you're praying for, sharing the gospel with, and equipping to do the same. Squares are believers, circles are not yet. Everything stays in your own browser."
 	cta="Build your map"
-	href="https://robbyambler.github.io/Oikos-map/"
-	repoHref="https://github.com/robbyambler/Oikos-map/"
+	href="https://robbyambler.github.io/oikos-map/"
+	repoHref="https://github.com/robbyambler/oikos-map/"
 	accent="#10b981"
 	bg="#ecfdf5"
 />
