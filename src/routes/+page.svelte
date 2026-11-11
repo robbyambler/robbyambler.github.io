@@ -1,10 +1,47 @@
 <script lang="ts">
 	import Hero from '$lib/components/Hero.svelte';
 	import ProjectSection from '$lib/components/ProjectSection.svelte';
+
+	const siteUrl = 'https://robbyambler.github.io/';
+	const title = 'Against All Odds: Robby Ambler, Technology Meets Mission';
+	const description =
+		'Robby Ambler builds tools and technology for missionaries, from Oikos Map to Reach RVA and the North American Bengali Network. Based in Henrico, Virginia.';
+
+	// Structured data for search engines. "<" is escaped so the JSON can never close the script tag early.
+	const jsonLd = JSON.stringify([
+		{
+			'@context': 'https://schema.org',
+			'@type': 'Person',
+			name: 'Robby Ambler',
+			url: siteUrl,
+			sameAs: ['https://github.com/robbyambler']
+		},
+		{
+			'@context': 'https://schema.org',
+			'@type': 'WebSite',
+			name: 'Against All Odds',
+			url: siteUrl,
+			author: { '@type': 'Person', name: 'Robby Ambler' }
+		}
+	]).replace(/</g, '\\u003c');
 </script>
 
 <svelte:head>
-	<title>Against All Odds</title>
+	<title>{title}</title>
+	<meta name="description" content={description} />
+	<meta name="author" content="Robby Ambler" />
+	<link rel="canonical" href={siteUrl} />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Against All Odds" />
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={description} />
+	<meta property="og:url" content={siteUrl} />
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:title" content={title} />
+	<meta name="twitter:description" content={description} />
+
+	{@html `<script type="application/ld+json">${jsonLd}</script>`}
 </svelte:head>
 
 <Hero />
@@ -71,4 +108,18 @@
 	href="https://reachrva.com"
 	accent="#e11d48"
 	bg="#fff1f2"
+/>
+
+<ProjectSection
+	id="dhaka"
+	num="06"
+	eyebrow="Arcade Game"
+	title="Dhaka Dash"
+	description="Ever tried to cross the road in Dhaka? Now you can, without the bruises. Help Rupa dodge buses, rickshaws and river launches across ten streets, with one life bar and a bus that is definitely coming the wrong way. Plays in English and Bengali."
+	cta="Play Dhaka Dash"
+	href="https://robbyambler.github.io/dhaka-dash/"
+	repoHref="https://github.com/robbyambler/dhaka-dash"
+	accent="#ea580c"
+	bg="#fff7ed"
+	flip={true}
 />

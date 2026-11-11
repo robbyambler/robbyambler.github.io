@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://robbyambler.github.io/sitemap.xml
