@@ -123,3 +123,16 @@
 	bg="#fff7ed"
 	flip={true}
 />
+
+<ProjectSection
+	id="stones"
+	num="07"
+	eyebrow="Party Game"
+	title="Twelve Stones"
+	description="Bible trivia around a board, played on everyone's phones at once. Roll, pick a direction, and answer for the category you land on. Miss one and the fastest friend at the table steals your stone. No app, no accounts, just a four-letter code."
+	cta="Play Twelve Stones"
+	href="https://robbyambler.github.io/twelve-stones/"
+	repoHref="https://github.com/robbyambler/twelve-stones"
+	accent="#22318c"
+	bg="#eef1f7"
+/>

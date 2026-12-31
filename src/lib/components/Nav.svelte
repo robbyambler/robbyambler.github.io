@@ -14,6 +14,7 @@
 		{ href: '#nab',      label: 'NAB Network',    color: '#f59e0b' },
 		{ href: '#reachrva', label: 'Reach RVA',      color: '#e11d48' },
 		{ href: '#dhaka',    label: 'Dhaka Dash',     color: '#ea580c' },
+		{ href: '#stones',   label: 'Twelve Stones',  color: '#22318c' },
 	];
 </script>
 
@@ -26,11 +27,11 @@
 			AAO
 		</a>
 
-		<div class="hidden md:flex items-center gap-8">
+		<div class="hidden lg:flex items-center gap-7">
 			{#each links as { href, label, color }}
 				<a
 					{href}
-					class="nav-link text-sm text-[#78716c] hover:text-[#1c1917] transition-colors duration-200"
+					class="nav-link whitespace-nowrap text-sm text-[#78716c] hover:text-[#1c1917] transition-colors duration-200"
 					style="--link-color: {color}"
 				>
 					{label}
@@ -40,7 +41,7 @@
 
 		<a
 			href="mailto:robby.ambler@gmail.com"
-			class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium border border-[#e7e5e4] text-[#1c1917] hover:bg-[#f5f5f4] transition-all duration-200"
+			class="hidden md:inline-flex whitespace-nowrap items-center gap-2 px-4 py-2 rounded-full text-sm font-medium border border-[#e7e5e4] text-[#1c1917] hover:bg-[#f5f5f4] transition-all duration-200"
 		>
 			Get in touch
 		</a>
